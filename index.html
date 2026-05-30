@@ -1,0 +1,551 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DevTemplate | Modern Business Solutions</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- NAVIGATION -->
+<header class="header" id="header">
+  <div class="container">
+
+    <nav class="navbar">
+
+      <!-- LOGO -->
+      <a href="#" class="logo">
+        <i class="fas fa-layer-group"></i>
+        Dev<span>Template</span>
+      </a>
+
+      <!-- NAV MENU -->
+      <ul class="nav-menu" id="navMenu">
+        <li class="nav-item">
+          <a href="#hero" class="nav-link">Home</a>
+        </li>
+
+        <li class="nav-item">
+          <a href="#features" class="nav-link">Features</a>
+        </li>
+
+        <li class="nav-item">
+          <a href="#how-it-works" class="nav-link">How It Works</a>
+        </li>
+
+        <li class="nav-item">
+          <a href="#pricing" class="nav-link">Pricing</a>
+        </li>
+
+        <li class="nav-item">
+          <a href="#testimonials" class="nav-link">Testimonials</a>
+        </li>
+      </ul>
+
+      <!-- NAV BUTTONS -->
+      <div class="nav-buttons">
+
+        <button class="btn btn-outline" id="loginBtn">
+          Log In
+        </button>
+
+        <button class="btn btn-primary" id="signupBtn">
+          Sign Up
+        </button>
+
+        <!-- HAMBURGER -->
+        <div class="hamburger" id="hamburger">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </div>
+
+      </div>
+
+    </nav>
+  </div>
+</header>
+
+<!-- LOGIN MODAL -->
+<div class="modal" id="loginModal">
+  <div class="modal-box">
+
+    <span class="close-btn" id="closeLogin">&times;</span>
+
+    <h2>Welcome Back</h2>
+    <p>Login to your account</p>
+
+    <form>
+      <div class="input-group">
+        <input type="text" placeholder="Full Name" required>
+      </div>
+
+      <div class="input-group">
+        <input type="email" placeholder="Email Address" required>
+      </div>
+
+      <div class="input-group">
+        <input type="password" placeholder="Password" required>
+      </div>
+
+      <button type="submit" class="btn btn-primary modal-btn">
+        Log In
+      </button>
+    </form>
+
+  </div>
+</div>
+
+<!-- SIGNUP MODAL -->
+<div class="modal" id="signupModal">
+  <div class="modal-box">
+
+    <span class="close-btn" id="closeSignup">&times;</span>
+
+    <h2>Create Account</h2>
+    <p>Start your free account today</p>
+
+    <form>
+      <div class="input-group">
+        <input type="text" placeholder="Full Name" required>
+      </div>
+
+      <div class="input-group">
+        <input type="email" placeholder="Email Address" required>
+      </div>
+
+      <div class="input-group">
+        <input type="password" placeholder="Create Password" required>
+      </div>
+
+      <button type="submit" class="btn btn-primary modal-btn">
+        Sign Up
+      </button>
+    </form>
+
+  </div>
+</div>
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="hero">
+        <div class="hero-bg"></div>
+        <div class="container">
+            <div class="hero-content">
+                <span class="hero-badge">🚀 New: AI-Powered Analytics Available</span>
+                <h1>Transform Your Business With <span class="gradient-text">DevTemplate</span></h1>
+                <p>Streamline operations, boost productivity, and scale your revenue with our all-in-one platform trusted by 500+ companies worldwide.</p>
+                <div class="hero-buttons">
+                    <button class="btn btn-primary btn-large" id="heroSignup">
+                        Start Free Trial <i class="fas fa-arrow-right"></i>
+                    </button>
+                    <button class="btn btn-secondary btn-large">
+                        <i class="fas fa-play"></i> Watch Demo
+                    </button>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <span class="stat-number">500+</span>
+                        <span class="stat-label">Active Companies</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">98%</span>
+                        <span class="stat-label">Customer Satisfaction</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">10M+</span>
+                        <span class="stat-label">Transactions</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="dashboard-preview">
+                    <div class="dashboard-header">
+                        <div class="window-dot red"></div>
+                        <div class="window-dot yellow"></div>
+                        <div class="window-dot green"></div>
+                    </div>
+                    <div class="dashboard-body">
+                        <div class="chart-area">
+                            <div class="graph-line"></div>
+                            <div class="graph-line"></div>
+                            <div class="graph-line"></div>
+                            <div class="graph-line"></div>
+                            <div class="graph-line"></div>
+                        </div>
+                        <div class="stats-cards">
+                            <div class="mini-card">
+                                <span>Revenue</span>
+                                <strong>+24%</strong>
+                            </div>
+                            <div class="mini-card">
+                                <span>Users</span>
+                                <strong>+12%</strong>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FEATURES SECTION -->
+    <section class="features" id="features">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Features</span>
+                <h2>Everything You Need to Succeed</h2>
+                <p>Powerful tools designed to help your business grow and thrive in the digital economy.</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-bolt"></i>
+                    </div>
+                    <h3>Lightning Fast</h3>
+                    <p>Experience lightning-fast performance with our optimized infrastructure that processes data in milliseconds.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-shield-halved"></i>
+                    </div>
+                    <h3>Bank-Grade Security</h3>
+                    <p>Your data is protected with enterprise-grade encryption and security protocols compliant with SOC2.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3>Real-time Analytics</h3>
+                    <p>Get actionable insights with our real-time analytics dashboard. Monitor KPIs and make data-driven decisions.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-puzzle-piece"></i>
+                    </div>
+                    <h3>Easy Integrations</h3>
+                    <p>Connect seamlessly with over 50+ popular tools including Slack, Salesforce, HubSpot, and more.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3>Team Collaboration</h3>
+                    <p>Built-in collaboration tools allow your team to work together in real-time, anywhere in the world.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-headset"></i>
+                    </div>
+                    <h3>24/7 Support</h3>
+                    <p>Our dedicated support team is available around the clock to help you resolve any issues instantly.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- HOW IT WORKS SECTION -->
+    <section class="how-it-works" id="how-it-works">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Process</span>
+                <h2>How It Works</h2>
+                <p>Get started in three simple steps and transform your business today.</p>
+            </div>
+            <div class="steps-container">
+                <div class="step">
+                    <div class="step-number">01</div>
+                    <div class="step-content">
+                        <h3>Create Account</h3>
+                        <p>Sign up for free in less than 2 minutes. No credit card required.</p>
+                    </div>
+                </div>
+                <div class="step-connector"></div>
+                <div class="step">
+                    <div class="step-number">02</div>
+                    <div class="step-content">
+                        <h3>Connect Data</h3>
+                        <p>Import your existing data or connect your business tools with one click.</p>
+                    </div>
+                </div>
+                <div class="step-connector"></div>
+                <div class="step">
+                    <div class="step-number">03</div>
+                    <div class="step-content">
+                        <h3>Start Growing</h3>
+                        <p>Watch your business grow with actionable insights and automated workflows.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PRICING SECTION -->
+    <section class="pricing" id="pricing">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Pricing</span>
+                <h2>Simple, Transparent Pricing</h2>
+                <p>Choose the plan that fits your business needs. No hidden fees.</p>
+            </div>
+            <div class="pricing-toggle">
+                <span class="toggle-label">Monthly</span>
+                <label class="switch">
+                    <input type="checkbox" id="billingToggle">
+                    <span class="slider round"></span>
+                </label>
+                <span class="toggle-label">Yearly <span class="discount-badge">Save 20%</span></span>
+            </div>
+            <div class="pricing-grid">
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <h3>Starter</h3>
+                        <p>Perfect for small businesses</p>
+                    </div>
+                    <div class="pricing-price">
+                        <span class="currency">$</span>
+                        <span class="amount">29</span>
+                        <span class="period">/month</span>
+                    </div>
+                    <ul class="pricing-features">
+                        <li><i class="fas fa-check"></i> 5 Team Members</li>
+                        <li><i class="fas fa-check"></i> 10GB Storage</li>
+                        <li><i class="fas fa-check"></i> Basic Analytics</li>
+                        <li><i class="fas fa-check"></i> Email Support</li>
+                    </ul>
+                    <button class="btn btn-outline full-width">Get Started</button>
+                </div>
+                <div class="pricing-card popular">
+                    <div class="popular-badge">Most Popular</div>
+                    <div class="pricing-header">
+                        <h3>Professional</h3>
+                        <p>For growing teams</p>
+                    </div>
+                    <div class="pricing-price">
+                        <span class="currency">$</span>
+                        <span class="amount">79</span>
+                        <span class="period">/month</span>
+                    </div>
+                    <ul class="pricing-features">
+                        <li><i class="fas fa-check"></i> 25 Team Members</li>
+                        <li><i class="fas fa-check"></i> 100GB Storage</li>
+                        <li><i class="fas fa-check"></i> Advanced Analytics</li>
+                        <li><i class="fas fa-check"></i> Priority Support</li>
+                        <li><i class="fas fa-check"></i> API Access</li>
+                    </ul>
+                    <button class="btn btn-primary full-width">Get Started</button>
+                </div>
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <h3>Enterprise</h3>
+                        <p>For large organizations</p>
+                    </div>
+                    <div class="pricing-price">
+                        <span class="currency">$</span>
+                        <span class="amount">199</span>
+                        <span class="period">/month</span>
+                    </div>
+                    <ul class="pricing-features">
+                        <li><i class="fas fa-check"></i> Unlimited Members</li>
+                        <li><i class="fas fa-check"></i> Unlimited Storage</li>
+                        <li><i class="fas fa-check"></i> Custom Analytics</li>
+                        <li><i class="fas fa-check"></i> 24/7 Dedicated Support</li>
+                        <li><i class="fas fa-check"></i> Custom Integrations</li>
+                    </ul>
+                    <button class="btn btn-outline full-width">Contact Sales</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TESTIMONIALS SECTION -->
+    <section class="testimonials" id="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Testimonials</span>
+                <h2>Trusted by Industry Leaders</h2>
+                <p>See what our customers have to say about their experience with NexStream.</p>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p>"NexStream has completely transformed how we manage our operations. The automation features alone have saved us over 20 hours per week!"</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">JS</div>
+                        <div class="author-info">
+                            <h4>John Smith</h4>
+                            <span>CEO, TechStart Inc.</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p>"The best investment we've made for our business. The analytics dashboard is intuitive and the support team is incredible."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">EJ</div>
+                        <div class="author-info">
+                            <h4>Emily Johnson</h4>
+                            <span>Marketing Director, GrowFast</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p>"We migrated from a competitor and haven't looked back. The platform is fast, reliable, and packed with features."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">MR</div>
+                        <div class="author-info">
+                            <h4>Michael Rodriguez</h4>
+                            <span>Founder, DataDrive</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA SECTION -->
+<section class="cta" id="cta">
+  <div class="container">
+    <div class="cta-content">
+
+      <span class="cta-badge">🚀 Start Growing Today</span>
+
+      <h2>Ready to Transform Your Business?</h2>
+
+      <p>
+        Join 500+ companies already scaling faster with NexStream’s
+        powerful automation, analytics, and collaboration tools.
+        Start your free 14-day trial today.
+      </p>
+
+      <div class="cta-buttons">
+        <button class="btn btn-white btn-large" id="ctaSignup">
+          Get Started Free
+        </button>
+
+        <button class="btn btn-outline-white btn-large">
+          Contact Sales
+        </button>
+      </div>
+
+      <div class="cta-stats">
+        <div class="stat">
+          <h3>500+</h3>
+          <span>Companies</span>
+        </div>
+
+        <div class="stat">
+          <h3>99.9%</h3>
+          <span>Uptime</span>
+        </div>
+
+        <div class="stat">
+          <h3>24/7</h3>
+          <span>Support</span>
+        </div>
+      </div>
+
+      <p class="cta-note">
+        No credit card required • Cancel anytime
+      </p>
+
+    </div>
+  </div>
+</section>
+
+    <!-- FOOTER -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+
+      <!-- BRAND -->
+      <div class="footer-col">
+        <a href="#" class="logo">
+          <i class="fas fa-layer-group"></i>
+          Dev<span>Template</span>
+        </a>
+
+        <p>
+          Empowering businesses with intelligent solutions for the digital age.
+        </p>
+
+        <div class="social-links">
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-linkedin"></i></a>
+          <a href="#"><i class="fab fa-facebook"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+        </div>
+      </div>
+
+      <!-- PRODUCT -->
+      <div class="footer-col">
+        <h4>Product</h4>
+        <ul>
+          <li><a href="#">Features</a></li>
+          <li><a href="#">Pricing</a></li>
+          <li><a href="#">Integrations</a></li>
+          <li><a href="#">API</a></li>
+        </ul>
+      </div>
+
+      <!-- COMPANY -->
+      <div class="footer-col">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="#">About Us</a></li>
+          <li><a href="#">Careers</a></li>
+          <li><a href="#">Blog</a></li>
+          <li><a href="#">Press</a></li>
+        </ul>
+      </div>
+
+      <!-- RESOURCES -->
+      <div class="footer-col">
+        <h4>Resources</h4>
+        <ul>
+          <li><a href="#">Documentation</a></li>
+          <li><a href="#">Help Center</a></li>
+          <li><a href="#">Community</a></li>
+          <li><a href="#">Contact Support</a></li>
+        </ul>
+      </div>
+
+    </div>
+
+    <!-- BOTTOM -->
+    <div class="footer-bottom">
+      <p>© 2026 NexStream. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
